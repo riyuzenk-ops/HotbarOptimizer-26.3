@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "hotbaroptimizer",
+  "version": "${version}",
+  "name": "HotbarOptimizer",
+  "description": "Client-side only. Sends the selected-hotbar-slot update the moment the slot changes instead of waiting for the next client tick.",
+  "authors": ["HotbarOptimizer contributors"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.hotbaroptimizer.HotbarOptimizerClient"],
+    "modmenu": ["com.hotbaroptimizer.ModMenuIntegration"]
+  },
+  "mixins": ["HotbarOptimizer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "recommends": {
+    "modmenu": "*",
+    "cloth-config": "*"
+  }
+}
